@@ -24,17 +24,17 @@ type NavItem = {
 
 const NAV: NavItem[] = [
   {
-    label: "01. Tienda online",
+    label: "Tienda online",
     href: "https://www.mercadolibre.com.ar/tienda/caissa",
     external: true,
     Icon: MercadoLibre,
   },
   {
-    label: "02. Venta a empresas",
+    label: "Venta a empresas",
     href: "https://tienda.caissa.com.ar",
     external: true,
   },
-  { label: "03. Revendedores", href: WA, external: true },
+  { label: "Revendedores", href: WA, external: true },
 ]
 
 export function Header() {
